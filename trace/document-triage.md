@@ -25,7 +25,7 @@ to check your work.
 | Feature | features/document-triage.feature, "An expedited weekend appeal keeps its original clock" |
 | Code | src/document-triage.js, triageDocument: weekend clock starts at receipt; uncertain urgency is expedited |
 | Evidence | npm run test:bdd -- --tags @003-US4-AS3: 3 scenarios (3 passed) |
-| Not proven by the evidence | an unassigned expedited appeal (003-US4-AS2) |
+| Not proven by the evidence | the on-call queue is (003-US4-AS2) |
 
 ## Gaps
 
