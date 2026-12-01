@@ -29,7 +29,7 @@ to check your work.
 
 ## Gaps
 
-- **Scenario with no automated evidence:**
-- **Why it matters:**
-- **Unconfirmed capability:**
-- **Who could confirm it:**
+- **Scenario with no automated evidence: 003-FR-001-review**
+- **Why it matters: Information is required for routing**
+- **Unconfirmed capability: Information reuqired for routing**
+- **Who could confirm it: Engineering Lead**
