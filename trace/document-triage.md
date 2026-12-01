@@ -19,13 +19,13 @@ to check your work.
 
 | Link | What you found |
 | --- | --- |
-| Intent | |
-| Requirement | |
-| Scenario | |
-| Feature | |
-| Code | |
-| Evidence | |
-| Not proven by the evidence | |
+| Intent | Brief promt: "Confidence determines who routes a claim form." |
+| Requirement | 003-FR-016: System MUST alert the supervisor when half a window passes unassigned, and the on-call queue when expedited documents arrive outside business hours. |
+| Scenario | 003-US4-AS3: An expedited weekend appeal keeps its original clock |
+| Feature | features/document-triage.feature, "An expedited weekend appeal keeps its original clock" |
+| Code | src/document-triage.js, triageDocument: weekend clock starts at receipt; uncertain urgency is expedited |
+| Evidence | npm run test:bdd -- --tags @003-US4-AS3: 3 scenarios (3 passed) |
+| Not proven by the evidence | an unassigned expedited appeal (003-US4-AS2) |
 
 ## Gaps
 
